@@ -1,0 +1,18 @@
+{
+  "name": "overlay-app",
+  "version": "1.0.0",
+  "main": "electron/app.js",
+  "scripts": {
+    "react": "cd site && npm start",
+    "electron": "electron electron/app.js",
+    "dev": "concurrently \"npm run react\" \"npm run electron\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "electron": "^40.0.0"
+  }
+}
